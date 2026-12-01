@@ -1,0 +1,11 @@
+{
+  "name": "هاوبیر مۆبایل",
+  "short_name": "هاوبیر",
+  "lang": "ckb",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f8",
+  "theme_color": "#171923",
+  "description": "سیستەمی حساباتی هاوبیر مۆبایل"
+}
